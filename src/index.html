@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luma | Photo search</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"
+        ><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#395beb" />
+          <circle fill="white" cx="21.5" cy="10" r="3" />
+          <path fill="white" d="M5 23 13 10 18 18 21 14 27 23Z" /></svg
+        >Luma</a
+      >
+      <a
+        class="credit"
+        href="https://pixabay.com/"
+        rel="noopener noreferrer"
+        target="_blank"
+        >Photos by Pixabay
+        <span aria-hidden="true"
+          ><svg
+            width="13"
+            height="13"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M3 13 13 3M4 3h9v9" /></svg></span
+      ></a>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Find your next photo<span>.</span></h1>
+        <form class="form" role="search">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            type="search"
+            name="search-text"
+            placeholder="Search images..."
+            aria-label="Search images"
+            maxlength="100"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+      </section>
+      <section class="suggestions">
+        <h2>Explore by theme</h2>
+        <div class="themes">
+          <button type="button" data-query="Mountains">
+            <img src="./img/mountains.jpg" alt="" /><span>Mountains</span
+            ><span aria-hidden="true"
+              ><svg
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M3 13 13 3M4 3h9v9" /></svg
+            ></span></button
+          ><button type="button" data-query="Coastlines">
+            <img src="./img/coastlines.jpg" alt="" /><span>Coastlines</span
+            ><span aria-hidden="true"
+              ><svg
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M3 13 13 3M4 3h9v9" /></svg
+            ></span></button
+          ><button type="button" data-query="Flowers">
+            <img src="./img/flowers.jpg" alt="" /><span>Flowers</span
+            ><span aria-hidden="true"
+              ><svg
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M3 13 13 3M4 3h9v9" /></svg
+            ></span></button
+          ><button type="button" data-query="Sailing">
+            <img src="./img/sailing.jpg" alt="" /><span>Sailing</span
+            ><span aria-hidden="true"
+              ><svg
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M3 13 13 3M4 3h9v9" /></svg
+            ></span>
+          </button>
+        </div>
+      </section>
+      <h2 class="results-title" aria-live="polite" hidden></h2>
+      <ul class="gallery"></ul>
+      <button type="button" class="load-more" hidden>Load more</button>
+      <div
+        class="loader"
+        role="status"
+        aria-label="Loading photos"
+        hidden
+      ></div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
